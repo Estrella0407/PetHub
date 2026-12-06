@@ -29,7 +29,7 @@ The system aims to simplify the process of finding and accessing pet care servic
 The following screenshot demonstrates the user interface of PetHub, which provides a convenient platform for pet owners to explore different pet care services.
 
 <p align="center">
-  <img src="screenshots/Pethub.png" width="800" alt="PetHub System Interface">
+  <img src="Pethub.png" width="800" alt="PetHub System Interface">
 </p>
 
 ## Project Benefits
